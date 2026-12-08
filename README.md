@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Prashil1611/DSA-Problems/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/Prashil1611/DSA-Problems/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Prashil1611/DSA-Problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -319,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0050-powx-n](https://github.com/Prashil1611/DSA-Problems/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/Prashil1611/DSA-Problems/tree/master/0062-unique-paths) |
+| [0069-sqrtx](https://github.com/Prashil1611/DSA-Problems/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Prashil1611/DSA-Problems/tree/master/0070-climbing-stairs) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Prashil1611/DSA-Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -539,4 +541,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2080-range-frequency-queries](https://github.com/Prashil1611/DSA-Problems/tree/master/2080-range-frequency-queries) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Prashil1611/DSA-Problems/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
