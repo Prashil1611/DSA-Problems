@@ -21,20 +21,19 @@ class Solution {
     }
 
     private boolean helper(List<List<Integer>> adj, int src, int dest, boolean[] visited){
-        
+
         if(src == dest) return true;
-        
+
         visited[src] = true;
-        
-        for (int i = 0; i < adj.get(src).size(); i++){
-            
-            int neighbour = adj.get(src).get(i);
+
+        for (int neighbour : adj.get(src)){
+
             if(!visited[neighbour] && helper(adj, neighbour, dest, visited)){
                 return true;
             }
-            
+
         }
-        
+
         return false;
     }
 }
