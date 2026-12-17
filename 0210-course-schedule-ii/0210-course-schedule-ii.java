@@ -1,0 +1,73 @@
+class Solution {
+    public int[] findOrder(int numCourses, int[][] prerequisites) {
+
+        // this is same as it topological sort
+
+        // 1st create a adj list for given prerequisites
+        List<List<Integer>> adj = new ArrayList<>();
+        for (int i = 0; i < numCourses; i++){
+            adj.add(new ArrayList<>());
+        }
+
+        for (int i = 0; i < numCourses; i++){
+
+            for (int[] edge : prerequisites){
+
+                int u = edge[0];
+                int v = edge[1];
+                adj.get(v).add(u);
+
+            }
+        }
+
+        int n = numCourses;
+        boolean[] visited = new boolean[n];
+        boolean[] pathVisited = new boolean[n];
+
+        // if using DFS we need a stack
+        Stack<Integer> st = new Stack<>();
+        
+        for (int i = 0; i < n; i++){
+
+            if(!visited[i]){
+                if(dfs(adj, i, st, visited, pathVisited)){
+                    return new int[0];
+                }
+            }
+
+        }
+
+        int[] ans = new int[n];
+        for (int i = 0; i < n; i++){
+            ans[i] = st.pop();
+        }
+
+        return ans;
+
+    }
+
+    private boolean dfs(List<List<Integer>> adj, int src, Stack<Integer> st, boolean[] visited, boolean[] pathVisited){
+
+        visited[src] = true;
+        pathVisited[src] = true;
+
+        for (int neighbour : adj.get(src)){
+
+            if(!visited[neighbour]){
+                if(dfs(adj, neighbour, st, visited, pathVisited)){
+                    return true;
+                }
+            }
+            else if(pathVisited[neighbour]) {
+                return true;
+            }
+        }
+        
+        pathVisited[src] = false;
+        st.push(src);
+
+        return false;
+
+    }
+
+}
