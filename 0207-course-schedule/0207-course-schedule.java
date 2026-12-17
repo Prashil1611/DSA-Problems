@@ -18,46 +18,79 @@ class Solution {
             adj.get(v).add(u);
         }
 
-        boolean[] visited = new boolean[n];
-        boolean[] pathVisited = new boolean[n];
+        // // Using DFS
+        // boolean[] visited = new boolean[n];
+        // boolean[] pathVisited = new boolean[n];
 
-        // Using DFS
+        // for (int i = 0; i < n; i++){
+
+        //     if(!visited[i]){
+
+        //         if(dfs(adj, i, visited, pathVisited)){
+        //             return false;
+        //         }
+
+        //     }
+        // }
+
+        // return true;
+
+
+        // Using BFS --> Kanh's Algorithm
+        int[] indegree = new int[n];
         for (int i = 0; i < n; i++){
-
-            if(!visited[i]){
-
-                if(dfs(adj, i, visited, pathVisited)){
-                    return false;
-                }
-
+            for (int v : adj.get(i)){
+                indegree[v]++;
             }
         }
 
-        return true;
-    }
-
-    // Using DFS
-    private boolean dfs(List<List<Integer>> adj, int src, boolean[] visited, boolean[] pathVisited){
-
-        visited[src] = true;
-        pathVisited[src] = true;
-
-        for (int neighbour : adj.get(src)){
-
-            if(!visited[neighbour]){
-
-                if(dfs(adj, neighbour, visited, pathVisited)){
-                    return true;
-                }
-            }
-            else if(pathVisited[neighbour]){
-                return true;
-            }
-
+        // which vertex or node indegree is 0 then add in queue
+        Queue<Integer> q =  new LinkedList<>();
+        for (int i = 0; i < n; i++){
+            if(indegree[i] == 0) q.add(i);
         }
 
-        pathVisited[src] = false;
+        int count = 0;
 
-        return false;
+        while(!q.isEmpty()){
+
+            int node = q.poll();
+            count++;
+
+            for (int neighbour : adj.get(node)){
+                indegree[neighbour]--;
+                if(indegree[neighbour] == 0){
+                    q.add(neighbour);
+                }
+            }
+        }
+
+        return count == n;
+
     }
+
+    // // Using DFS
+    // private boolean dfs(List<List<Integer>> adj, int src, boolean[] visited, boolean[] pathVisited){
+
+    //     visited[src] = true;
+    //     pathVisited[src] = true;
+
+    //     for (int neighbour : adj.get(src)){
+
+    //         if(!visited[neighbour]){
+
+    //             if(dfs(adj, neighbour, visited, pathVisited)){
+    //                 return true;
+    //             }
+    //         }
+    //         else if(pathVisited[neighbour]){
+    //             return true;
+    //         }
+
+    //     }
+
+    //     pathVisited[src] = false;
+
+    //     return false;
+    // }
 }
