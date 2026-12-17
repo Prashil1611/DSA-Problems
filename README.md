@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0110-balanced-binary-tree](https://github.com/Prashil1611/DSA-Problems/tree/master/0110-balanced-binary-tree) |
 | [0113-path-sum-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0113-path-sum-ii) |
 | [0207-course-schedule](https://github.com/Prashil1611/DSA-Problems/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0210-course-schedule-ii) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Prashil1611/DSA-Problems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Prashil1611/DSA-Problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0797-all-paths-from-source-to-target](https://github.com/Prashil1611/DSA-Problems/tree/master/0797-all-paths-from-source-to-target) |
@@ -491,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Prashil1611/DSA-Problems/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0210-course-schedule-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/Prashil1611/DSA-Problems/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/Prashil1611/DSA-Problems/tree/master/0322-coin-change) |
 | [0797-all-paths-from-source-to-target](https://github.com/Prashil1611/DSA-Problems/tree/master/0797-all-paths-from-source-to-target) |
@@ -545,6 +547,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Prashil1611/DSA-Problems/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0210-course-schedule-ii) |
 | [0797-all-paths-from-source-to-target](https://github.com/Prashil1611/DSA-Problems/tree/master/0797-all-paths-from-source-to-target) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Prashil1611/DSA-Problems/tree/master/1971-find-if-path-exists-in-graph) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Prashil1611/DSA-Problems/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -589,4 +592,5 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Prashil1611/DSA-Problems/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0210-course-schedule-ii) |
 <!---LeetCode Topics End-->
