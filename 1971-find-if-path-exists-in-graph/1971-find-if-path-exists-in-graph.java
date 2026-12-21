@@ -16,24 +16,50 @@ class Solution {
 
         }
 
-        return helper(adj, source, destination, new boolean[n]);
+        // // using DFS
+        // return helper(adj, source, destination, new boolean[n]);
 
-    }
+        // Using BFS
+        Queue<Integer> q = new LinkedList<>();
+        q.add(source);
 
-    private boolean helper(List<List<Integer>> adj, int src, int dest, boolean[] visited){
+        boolean[] visited = new boolean[n];
+        visited[source] = true;
 
-        if(src == dest) return true;
+        while(!q.isEmpty()){
 
-        visited[src] = true;
+            int node = q.poll();
 
-        for (int neighbour : adj.get(src)){
+            if(node == destination) return true;
 
-            if(!visited[neighbour] && helper(adj, neighbour, dest, visited)){
-                return true;
+            for (int neighbour : adj.get(node)){
+
+                if(!visited[neighbour]){
+                    visited[neighbour] = true;
+                    q.add(neighbour);
+                }
             }
-
         }
 
         return false;
+
     }
+
+    // // using DFS
+    // private boolean helper(List<List<Integer>> adj, int src, int dest, boolean[] visited){
+
+    //     if(src == dest) return true;
+
+    //     visited[src] = true;
+
+    //     for (int neighbour : adj.get(src)){
+
+    //         if(!visited[neighbour] && helper(adj, neighbour, dest, visited)){
+    //             return true;
+    //         }
+
+    //     }
+
+    //     return false;
+    // }
 }
