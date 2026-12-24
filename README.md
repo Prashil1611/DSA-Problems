@@ -349,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0069-sqrtx](https://github.com/Prashil1611/DSA-Problems/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Prashil1611/DSA-Problems/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/Prashil1611/DSA-Problems/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Prashil1611/DSA-Problems/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Prashil1611/DSA-Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/Prashil1611/DSA-Problems/tree/master/1201-ugly-number-iii) |
@@ -617,4 +618,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/Prashil1611/DSA-Problems/tree/master/0743-network-delay-time) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Prashil1611/DSA-Problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
