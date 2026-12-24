@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0090-subsets-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/Prashil1611/DSA-Problems/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/Prashil1611/DSA-Problems/tree/master/0231-power-of-two) |
+| [0672-bulb-switcher-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Prashil1611/DSA-Problems/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Prashil1611/DSA-Problems/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Prashil1611/DSA-Problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0210-course-schedule-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0210-course-schedule-ii) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Prashil1611/DSA-Problems/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Prashil1611/DSA-Problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0672-bulb-switcher-ii) |
 | [0743-network-delay-time](https://github.com/Prashil1611/DSA-Problems/tree/master/0743-network-delay-time) |
 | [0797-all-paths-from-source-to-target](https://github.com/Prashil1611/DSA-Problems/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/Prashil1611/DSA-Problems/tree/master/0802-find-eventual-safe-states) |
@@ -352,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0319-bulb-switcher](https://github.com/Prashil1611/DSA-Problems/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Prashil1611/DSA-Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/Prashil1611/DSA-Problems/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Prashil1611/DSA-Problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2409-count-days-spent-together](https://github.com/Prashil1611/DSA-Problems/tree/master/2409-count-days-spent-together) |
@@ -502,6 +505,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0210-course-schedule-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0210-course-schedule-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/Prashil1611/DSA-Problems/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/Prashil1611/DSA-Problems/tree/master/0322-coin-change) |
+| [0672-bulb-switcher-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0672-bulb-switcher-ii) |
 | [0743-network-delay-time](https://github.com/Prashil1611/DSA-Problems/tree/master/0743-network-delay-time) |
 | [0797-all-paths-from-source-to-target](https://github.com/Prashil1611/DSA-Problems/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/Prashil1611/DSA-Problems/tree/master/0802-find-eventual-safe-states) |
