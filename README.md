@@ -223,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Prashil1611/DSA-Problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Prashil1611/DSA-Problems/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Prashil1611/DSA-Problems/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Prashil1611/DSA-Problems/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Prashil1611/DSA-Problems/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/Prashil1611/DSA-Problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
@@ -364,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Prashil1611/DSA-Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Prashil1611/DSA-Problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3886-sum-of-sortable-integers](https://github.com/Prashil1611/DSA-Problems/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/Prashil1611/DSA-Problems/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
@@ -430,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1441-build-an-array-with-stack-operations](https://github.com/Prashil1611/DSA-Problems/tree/master/1441-build-an-array-with-stack-operations) |
 | [2295-replace-elements-in-an-array](https://github.com/Prashil1611/DSA-Problems/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Prashil1611/DSA-Problems/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3894-traffic-signal-color](https://github.com/Prashil1611/DSA-Problems/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
