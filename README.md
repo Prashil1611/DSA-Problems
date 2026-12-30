@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2965-find-missing-and-repeated-values](https://github.com/Prashil1611/DSA-Problems/tree/master/2965-find-missing-and-repeated-values) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Prashil1611/DSA-Problems/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Prashil1611/DSA-Problems/tree/master/3483-unique-3-digit-even-numbers) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Prashil1611/DSA-Problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Prashil1611/DSA-Problems/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Prashil1611/DSA-Problems/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Prashil1611/DSA-Problems/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0231-power-of-two](https://github.com/Prashil1611/DSA-Problems/tree/master/0231-power-of-two) |
 | [0672-bulb-switcher-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Prashil1611/DSA-Problems/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Prashil1611/DSA-Problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Prashil1611/DSA-Problems/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Prashil1611/DSA-Problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Prashil1611/DSA-Problems/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -253,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1143-longest-common-subsequence](https://github.com/Prashil1611/DSA-Problems/tree/master/1143-longest-common-subsequence) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Prashil1611/DSA-Problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Prashil1611/DSA-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Prashil1611/DSA-Problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3665-twisted-mirror-path-count](https://github.com/Prashil1611/DSA-Problems/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Prashil1611/DSA-Problems/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Stack
@@ -578,6 +581,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0797-all-paths-from-source-to-target](https://github.com/Prashil1611/DSA-Problems/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/Prashil1611/DSA-Problems/tree/master/0802-find-eventual-safe-states) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Prashil1611/DSA-Problems/tree/master/1971-find-if-path-exists-in-graph) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Prashil1611/DSA-Problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Prashil1611/DSA-Problems/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -623,6 +627,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0207-course-schedule](https://github.com/Prashil1611/DSA-Problems/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/Prashil1611/DSA-Problems/tree/master/0802-find-eventual-safe-states) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Prashil1611/DSA-Problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Kosaraju's Algorithm
 |  |
 | ------- |
@@ -639,4 +644,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Prashil1611/DSA-Problems/tree/master/0319-bulb-switcher) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Prashil1611/DSA-Problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
