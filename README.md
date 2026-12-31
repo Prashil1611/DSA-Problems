@@ -590,6 +590,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0743-network-delay-time](https://github.com/Prashil1611/DSA-Problems/tree/master/0743-network-delay-time) |
 | [0797-all-paths-from-source-to-target](https://github.com/Prashil1611/DSA-Problems/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/Prashil1611/DSA-Problems/tree/master/0802-find-eventual-safe-states) |
+| [1791-find-center-of-star-graph](https://github.com/Prashil1611/DSA-Problems/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Prashil1611/DSA-Problems/tree/master/1971-find-if-path-exists-in-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Prashil1611/DSA-Problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Prashil1611/DSA-Problems/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
