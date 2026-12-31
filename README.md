@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0875-koko-eating-bananas](https://github.com/Prashil1611/DSA-Problems/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/Prashil1611/DSA-Problems/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/Prashil1611/DSA-Problems/tree/master/0977-squares-of-a-sorted-array) |
+| [0994-rotting-oranges](https://github.com/Prashil1611/DSA-Problems/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/Prashil1611/DSA-Problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/Prashil1611/DSA-Problems/tree/master/1010-pairs-of-songs-with-total-durations-divisible-by-60) |
 | [1254-number-of-closed-islands](https://github.com/Prashil1611/DSA-Problems/tree/master/1254-number-of-closed-islands) |
@@ -484,6 +485,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0063-unique-paths-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Prashil1611/DSA-Problems/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/Prashil1611/DSA-Problems/tree/master/0079-word-search) |
+| [0994-rotting-oranges](https://github.com/Prashil1611/DSA-Problems/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/Prashil1611/DSA-Problems/tree/master/1254-number-of-closed-islands) |
 | [2965-find-missing-and-repeated-values](https://github.com/Prashil1611/DSA-Problems/tree/master/2965-find-missing-and-repeated-values) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Prashil1611/DSA-Problems/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -535,6 +537,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0743-network-delay-time](https://github.com/Prashil1611/DSA-Problems/tree/master/0743-network-delay-time) |
 | [0797-all-paths-from-source-to-target](https://github.com/Prashil1611/DSA-Problems/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/Prashil1611/DSA-Problems/tree/master/0802-find-eventual-safe-states) |
+| [0994-rotting-oranges](https://github.com/Prashil1611/DSA-Problems/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/Prashil1611/DSA-Problems/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Prashil1611/DSA-Problems/tree/master/1971-find-if-path-exists-in-graph) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Prashil1611/DSA-Problems/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
