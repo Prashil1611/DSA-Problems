@@ -15,7 +15,7 @@ class KthLargest {
             }
             else if(num > pq.peek()){
                 pq.offer(num);
-                if(pq.size() > k) pq.poll();
+                pq.poll();
             }
         }
         
