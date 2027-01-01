@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0739-daily-temperatures](https://github.com/Prashil1611/DSA-Problems/tree/master/0739-daily-temperatures) |
 | [0860-lemonade-change](https://github.com/Prashil1611/DSA-Problems/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Prashil1611/DSA-Problems/tree/master/0875-koko-eating-bananas) |
+| [0877-stone-game](https://github.com/Prashil1611/DSA-Problems/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/Prashil1611/DSA-Problems/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/Prashil1611/DSA-Problems/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/Prashil1611/DSA-Problems/tree/master/0994-rotting-oranges) |
@@ -266,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0322-coin-change](https://github.com/Prashil1611/DSA-Problems/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/Prashil1611/DSA-Problems/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/Prashil1611/DSA-Problems/tree/master/0678-valid-parenthesis-string) |
+| [0877-stone-game](https://github.com/Prashil1611/DSA-Problems/tree/master/0877-stone-game) |
 | [1143-longest-common-subsequence](https://github.com/Prashil1611/DSA-Problems/tree/master/1143-longest-common-subsequence) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Prashil1611/DSA-Problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Prashil1611/DSA-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -386,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/Prashil1611/DSA-Problems/tree/master/0509-fibonacci-number) |
 | [0672-bulb-switcher-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0672-bulb-switcher-ii) |
+| [0877-stone-game](https://github.com/Prashil1611/DSA-Problems/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/Prashil1611/DSA-Problems/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Prashil1611/DSA-Problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2409-count-days-spent-together](https://github.com/Prashil1611/DSA-Problems/tree/master/2409-count-days-spent-together) |
@@ -700,4 +703,16 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Prashil1611/DSA-Problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/Prashil1611/DSA-Problems/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/Prashil1611/DSA-Problems/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/Prashil1611/DSA-Problems/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
