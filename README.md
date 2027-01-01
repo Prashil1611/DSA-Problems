@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Prashil1611/DSA-Problems/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Prashil1611/DSA-Problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Prashil1611/DSA-Problems/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/Prashil1611/DSA-Problems/tree/master/0278-first-bad-version) |
 | [0875-koko-eating-bananas](https://github.com/Prashil1611/DSA-Problems/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/Prashil1611/DSA-Problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1201-ugly-number-iii](https://github.com/Prashil1611/DSA-Problems/tree/master/1201-ugly-number-iii) |
@@ -671,4 +672,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Prashil1611/DSA-Problems/tree/master/0703-kth-largest-element-in-a-stream) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Prashil1611/DSA-Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
