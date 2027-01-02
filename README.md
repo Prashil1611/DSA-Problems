@@ -236,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Prashil1611/DSA-Problems/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Prashil1611/DSA-Problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Prashil1611/DSA-Problems/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Prashil1611/DSA-Problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Prashil1611/DSA-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Prashil1611/DSA-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Prashil1611/DSA-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -365,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0560-subarray-sum-equals-k](https://github.com/Prashil1611/DSA-Problems/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/Prashil1611/DSA-Problems/tree/master/0904-fruit-into-baskets) |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/Prashil1611/DSA-Problems/tree/master/1010-pairs-of-songs-with-total-durations-divisible-by-60) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Prashil1611/DSA-Problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Prashil1611/DSA-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2080-range-frequency-queries](https://github.com/Prashil1611/DSA-Problems/tree/master/2080-range-frequency-queries) |
 | [2295-replace-elements-in-an-array](https://github.com/Prashil1611/DSA-Problems/tree/master/2295-replace-elements-in-an-array) |
